@@ -9,3 +9,4 @@ Joakim Hove              | T.B.A.
 Cintia Goncalves Machado | Latest Developments by TNO
  Atgeirr Rasmussen       | T.B.A
 Alf Birger Rustad        | T.B.A.
+Bård Skaflestad          | T.B.A
