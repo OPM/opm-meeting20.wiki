@@ -10,6 +10,7 @@ Cintia Goncalves Machado | TNO    | Latest Developments by TNO
 Atgeirr Rasmussen        | SINTEF | Improvements to OPM Flow since the last meeting
 Alf Birger Rustad        | Equinor| T.B.A.
 Bård Skaflestad          | SINTEF | Coarsening, upscaling and running on graphs
+Halvor Møll Nilsen       | SINTEF | Linear solvers and preconditioners for Flow
 
 
 
