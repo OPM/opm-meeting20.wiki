@@ -8,10 +8,10 @@ Tor Harald               | NORCE  | CO2 simulations in OPM
 Tom Hogervorst           | BigDataAccelerate | OPM hardware acceleration
 Joakim Hove              | OPM-OP | T.B.A.
 Cintia Goncalves Machado | TNO    | Latest Developments by TNO
+Halvor Møll Nilsen       | SINTEF | Linear solvers and preconditioners for Flow
 Atgeirr Rasmussen        | SINTEF | Improvements to OPM Flow since the last meeting
 Alf Birger Rustad        | Equinor| T.B.A.
 Bård Skaflestad          | SINTEF | Coarsening, upscaling and running on graphs
-Halvor Møll Nilsen       | SINTEF | Linear solvers and preconditioners for Flow
 
 
 
