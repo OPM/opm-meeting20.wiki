@@ -7,6 +7,25 @@ Tor Harald               | NORCE  | CO2 simulations in OPM
 Tom Hogervorst           | SINTEF | OPM hardware acceleration
 Joakim Hove              | OPM-OP | T.B.A.
 Cintia Goncalves Machado | TNO    | Latest Developments by TNO
-Atgeirr Rasmussen        | SINTEF | T.B.A
+Atgeirr Rasmussen        | SINTEF | Improvements to OPM Flow since the last meeting
 Alf Birger Rustad        | Equinor| T.B.A.
-Bård Skaflestad          | SINTEF | T.B.A
+Bård Skaflestad          | SINTEF | Coarsening, upscaling and running on graphs
+
+
+
+Proposed discussion topics 
+------------------
+* Serialization.
+* Well models, refactoring and improvements.
+* Prediction simulation.
+* Robustness of simulations.
+* Rethinking indices for phases, components, equations and variables.
+* Can we simplify the fluid systems significantly?
+* Status of prototype features, such as GPU, PETSc, adjoint, brine, foam etc.
+* Increasing the minimum C++/Dune/Boost versions?
+* Parallel scaling, ongoing work and future challenges.
+* Nonlinear solvers, adaptive implicit method.
+* Compile times, how can we reduce the "instantiation overkill"?
+* Future projects planned or applied for.
+* Performance comparison with other simulators.
+* Use of Python.
