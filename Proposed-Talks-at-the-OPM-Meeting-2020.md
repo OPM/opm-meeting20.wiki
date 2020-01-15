@@ -3,6 +3,7 @@ Please remember to also register for the meeting at our [registration page](http
 
 Presenter                | Institution |Title 
 -------------------------|-------------|----
+Bernd Flemisch           | Uni Stuttgart | Recent Developments in Dumux
 Tor Harald               | NORCE  | CO2 simulations in OPM
 Tom Hogervorst           | SINTEF | OPM hardware acceleration
 Joakim Hove              | OPM-OP | T.B.A.
