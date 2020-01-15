@@ -5,7 +5,7 @@ Presenter                | Institution |Title
 -------------------------|-------------|----
 Bernd Flemisch           | Uni Stuttgart | Recent Developments in Dumux
 Tor Harald               | NORCE  | CO2 simulations in OPM
-Tom Hogervorst           | SINTEF | OPM hardware acceleration
+Tom Hogervorst           | BigDataAccelerate | OPM hardware acceleration
 Joakim Hove              | OPM-OP | T.B.A.
 Cintia Goncalves Machado | TNO    | Latest Developments by TNO
 Atgeirr Rasmussen        | SINTEF | Improvements to OPM Flow since the last meeting
