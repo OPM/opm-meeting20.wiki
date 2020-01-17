@@ -6,7 +6,7 @@ Presenter                | Institution |Title
 Bernd Flemisch           | Uni Stuttgart | Recent Developments in Dumux
 Tor Harald               | NORCE  | CO2 simulations in OPM
 Tom Hogervorst           | BigDataAccelerate | OPM hardware acceleration
-Joakim Hove              | OPM-OP | T.B.A.
+Joakim Hove              | OPM-OP | Python in opm
 Cintia Goncalves Machado | TNO    | Latest Developments by TNO
 Halvor Møll Nilsen       | SINTEF | Linear solvers and preconditioners for Flow
 Atgeirr Rasmussen        | SINTEF | Improvements to OPM Flow since the last meeting
