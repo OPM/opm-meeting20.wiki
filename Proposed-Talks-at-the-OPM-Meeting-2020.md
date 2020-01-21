@@ -12,7 +12,7 @@ Halvor Møll Nilsen       | SINTEF | Linear solvers and preconditioners for Flow
 Atgeirr Rasmussen        | SINTEF | Improvements to OPM Flow since the last meeting
 Alf Birger Rustad        | Equinor| T.B.A.
 Bård Skaflestad          | SINTEF | Coarsening, upscaling and running on graphs
-
+Kai Bao                  | SINTEF | Surfactant and polymer flooding simulation with MRST
 
 
 Proposed discussion topics 
