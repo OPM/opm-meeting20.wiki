@@ -15,7 +15,7 @@ Feb 4 12:05-12:30 | Tor Harald               | NORCE  | CO2 simulations in OPM
 Feb 4 12:30-14:00 | |  | Lunch
 Feb 4 14:00-14:25 | Bernd Flemisch           | Uni Stuttgart | Recent Developments in Dumux
 Feb 4 14:25-14:50 | Halvor Møll Nilsen       | SINTEF | Linear solvers and preconditioners for Flow
-Feb 4 14:59-15:15 | Tom Hogervorst           | BigDataAccelerate | OPM hardware acceleration
+Feb 4 14:50-15:15 | Tom Hogervorst           | BigDataAccelerate | OPM hardware acceleration
 Feb 4 15:15-15:35 |  |  | Break
 Feb 4 15:35-17:30 |  |   | Discussion group /unconference 
 Feb 5 09:00-09:15 |  |  | Coffee
