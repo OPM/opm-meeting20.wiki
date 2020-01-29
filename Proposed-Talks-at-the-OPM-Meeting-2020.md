@@ -17,6 +17,7 @@ Feb 4 14:00-14:25 | Bernd Flemisch           | Uni Stuttgart | Recent Developmen
 Feb 4 14:25-14:50 | Halvor Møll Nilsen       | SINTEF | Linear solvers and preconditioners for Flow
 Feb 4 14:50-15:15 | Tom Hogervorst           | BigDataAccelerate | OPM hardware acceleration
 Feb 4 15:15-15:35 |  |  | Break
+Feb 4 15:35-16:00 | Jostein Alvestad / Torbjørn Skille | Equinor | Eclipse compatible Restart Files in OPM flow |
 Feb 4 15:35-17:30 |  |   | Discussion group /unconference 
 Feb 5 09:00-09:15 |  |  | Coffee
 Feb 5 09:15-09:40 | Kai Bao                  | SINTEF | Surfactant and polymer flooding simulation with MRST
