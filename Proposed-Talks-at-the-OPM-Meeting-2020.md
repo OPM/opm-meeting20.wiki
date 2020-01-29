@@ -3,20 +3,30 @@ Please remember to also register for the meeting at our [registration page](http
 
 Time |Presenter                | Institution |Title 
 -----|--------------------|-------------|----
-Feb 4 10:ß0-10:30 | Alf Birger Rustad        | Equinor| T.B.A.
-Feb 4 11:00-11:30 | Atgeirr Rasmussen        | SINTEF | Improvements to OPM Flow since the last meeting
-Feb 4 11:30-12:00 | Joakim Hove              | OPM-OP | Python in opm
-Feb 4 12:00-12:30 | Robert Klöfkorn          | NORCE  | Status of Python bindings for OPM-Flow
-Feb 4 14:00-14:30 | Cintia Goncalves Machado | TNO    | Latest Developments by TNO
-Feb 4 14:30-15:00 | Bernd Flemisch           | Uni Stuttgart | Recent Developments in Dumux
-Feb 4 15:00-15:30 | Tor Harald               | NORCE  | CO2 simulations in OPM
-Feb 4 16:00-16:30 | Halvor Møll Nilsen       | SINTEF | Linear solvers and preconditioners for Flow
-Feb 4 16:30-17:00 | Tom Hogervorst           | BigDataAccelerate | OPM hardware acceleration
-Feb 4 17:00-17:30 | Discussion group /unconference | |
-Feb 5 09:00-09:30 | Kai Bao                  | SINTEF | Surfactant and polymer flooding simulation with MRST
-Feb 5 09:30-10:00 | Bård Skaflestad          | SINTEF | Coarsening, upscaling and running on graphs
-Feb 5 10:00-12:30 | Unconference | |
-Feb 5 14:00-17:30 | Unconference | Developer | Hacking
+Feb 4 09:00-09:15   | | |Registration / Coffe | 
+Feb 4 09:15-09:40   | Markus Blatt | OPM-OP / HPC-SimSoft | Welcome / Introduction
+Feb 4 09:40-10:05 | Alf Birger Rustad        | Equinor| Summary of OPM and its Development
+Feb 4 10:05-10:30 | Atgeirr Rasmussen        | SINTEF | Improvements to OPM Flow since the last meeting
+Feb 4 10:30-10:50 | | | Break
+Feb 4 10:50-11:15 | Joakim Hove              | OPM-OP | Python in opm
+Feb 4 11:15-11:40 | Robert Klöfkorn          | NORCE  | Status of Python bindings for OPM-Flow
+Feb 4 11:40-12:05 | Cintia Goncalves Machado | TNO    | Latest Developments by TNO
+Feb 4 12:05-12:30 | Tor Harald               | NORCE  | CO2 simulations in OPM
+Feb 4 12:30-14:00 | |  | Lunch
+Feb 4 14:00-14:25 | Bernd Flemisch           | Uni Stuttgart | Recent Developments in Dumux
+Feb 4 14:25-14:50 | Halvor Møll Nilsen       | SINTEF | Linear solvers and preconditioners for Flow
+Feb 4 14:59-15:15 | Tom Hogervorst           | BigDataAccelerate | OPM hardware acceleration
+Feb 4 15:15-15:35 |  |  | Break
+Feb 4 15:35-17:30 |  |   | Discussion group /unconference 
+Feb 5 09:00-09:15 |  |  | Coffee
+Feb 5 09:15-09:40 | Kai Bao                  | SINTEF | Surfactant and polymer flooding simulation with MRST
+Feb 5 09:40-10:05 | Bård Skaflestad          | SINTEF | Coarsening, upscaling and running on graphs
+Feb 5 10:05-10:30 | Joakim Hove | OPM-OP | Recent and Future improvements to OPMRun
+Feb 5 10:30-12:30 | | | Unconference
+Feb 5 12:30-14:00 | | | Lunch
+Feb 5 14:00-15:35 | Unconference | Developer | Hacking
+Feb 5 15:35-15:55 | | | Break
+Feb 5 15:55-17:30 | Unconference | Developer | Hacking
 
 
 Proposed discussion topics 
